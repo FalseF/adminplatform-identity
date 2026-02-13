@@ -26,6 +26,7 @@ public static class ServiceCollectionExtensions
 
         services.AddHttpContextAccessor();
         services.AddScoped<IUserContext, UserContext>();
+        services.AddScoped(typeof(ICommandRepository<>), typeof(EfCommandRepository<>));
 
         services.AddScoped<IJwtTokenService>(_ =>
         new JwtTokenService(
@@ -47,6 +48,8 @@ public static class ServiceCollectionExtensions
         // Repositories
         services.AddScoped<IUserRepository,UserRepository>();
         services.AddScoped<IRefreshTokenRepository, RefreshTokenRepository>();
+        services.AddScoped<IUnitOfWork, EfUnitOfWork>();
+
 
         return services;
     }

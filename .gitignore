@@ -10,3 +10,8 @@
 /Logistic/obj
 /AdminPlatform.Domain/obj
 /AdminPlatform.Application/obj
+/AdminPlatform.WebApi/bin/Debug/net8.0
+/AdminPlatform.Infrastructure/bin/Debug/net8.0
+/AdminPlatform.Domain/bin/Debug/net8.0
+/AdminPlatform.Application/bin/Debug/net8.0
+/AdminPlatform.Shared/bin/Debug/net8.0

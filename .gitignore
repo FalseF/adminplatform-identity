@@ -1,0 +1,12 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/AdminPlatform.Infrastructure/obj
+/.vs
+/AdminPlatform.Shared/obj
+/AdminPlatform.WebApi/obj
+/Logistic/bin
+/Logistic/obj
+/AdminPlatform.Domain/obj
+/AdminPlatform.Application/obj

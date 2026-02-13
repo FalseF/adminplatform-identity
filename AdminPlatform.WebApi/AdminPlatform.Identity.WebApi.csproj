@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<RootNamespace>AdminPlatform.Identity.WebApi</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Abstractions" Version="2.3.9" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AdminPlatform.Application\AdminPlatform.Identity.Application.csproj" />
+    <ProjectReference Include="..\AdminPlatform.Domain\AdminPlatform.Identity.Domain.csproj" />
+    <ProjectReference Include="..\AdminPlatform.Infrastructure\AdminPlatform.Identity.Infrastructure.csproj" />
+    <ProjectReference Include="..\AdminPlatform.Shared\AdminPlatform.Identity.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
